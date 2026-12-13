@@ -187,15 +187,22 @@ examples/         example port_risk.json exports
 notebooks/        walkthrough notebook (committed without outputs)
 ```
 
+## Screenshot
+
+![PortWatch dashboard on the public BTS snapshot](docs/screenshots/2026-12-12_dashboard_overview.png)
+
+*Dashboard on the public BTS snapshot, viewed retrospectively (scores are for September 2023). The banner on the page
+states the failed validation verdict.*
+
 ## Not yet available
 
 These do not exist yet and nothing in this repository should be read as implying otherwise:
 
 - Archived release / DOI (e.g. Zenodo): none.
-- Tagged releases or packages on PyPI: none.
+- Releases: v0.1.0 is tagged and published as a GitHub release (December 2026). It is not archived and has no DOI yet. No package on PyPI.
 - Independent technical reviews: none (see [`docs/reviews/README.md`](docs/reviews/README.md)).
 - User feedback, adoption or download figures: none.
-- Demo video and screenshots: none.
+- Demo video: none. One dashboard screenshot is in [`docs/screenshots/`](docs/screenshots/).
 - Docker image: a `Dockerfile` is provided but has not been built or tested.
 - CI: GitHub Actions runs the test suite on Ubuntu with Python 3.11 and 3.12. The first run, on 2026-12-13 (UTC), **failed**
   one of 74 tests on both versions: `examples/port_risk.json` was missing from the repository because a
@@ -211,7 +218,7 @@ These do not exist yet and nothing in this repository should be read as implying
    integrated today).
 4. Model real publication lags so that lead times reflect when data is actually available.
 5. Re-run the pre-registered protocol on the extended data; seek independent review.
-6. First tagged release with an archived DOI once the above are in place.
+6. Archive a release with a DOI once the above are in place.
 
 ## Documentation
 

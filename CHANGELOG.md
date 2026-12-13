@@ -2,18 +2,25 @@
 
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
-semantic versioning. No release has been tagged or published yet.
+semantic versioning.
 
 ## [Unreleased]
 
-### Fixed
+Nothing yet.
+
+## [0.1.0] - 2026-12-12
+
+First tagged release.
+
+### Fixed before tagging
 - `examples/port_risk.json` (the public-data example export) was excluded from the repository
   by a `.gitignore` rule meant for a local output file, which made one test fail in the first
   CI run. The rule now applies to the repository root only and the file is committed.
 
-## [0.1.0] - 2026-12-12
+### Added before tagging
+- Dashboard screenshot in `docs/screenshots/`.
 
-Initial prototype.
+### Initial prototype
 
 ### Added
 - Ingestion of three public BTS tables (monthly TEU by port, national container-vessel
