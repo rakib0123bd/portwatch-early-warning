@@ -62,8 +62,10 @@ therefore has **no demonstrated operational predictive value** at this stage.
   not registered with a third party and there was no version-control history at
   the time, so this cannot be verified independently.
 - No independent technical review or replication has taken place.
-- The `Dockerfile` has not been built and the GitHub Actions workflow has not
-  been run. Tests were run on Windows with Python 3.12 only.
+- The `Dockerfile` has not been built. During development, tests were run on
+  Windows with Python 3.12 only. The GitHub Actions workflow (Ubuntu, Python
+  3.11 and 3.12) first ran on 2026-12-13 (UTC) and failed one test because an example
+  file was excluded by `.gitignore`; that was corrected in the next commit.
 
 ## Synthetic data
 

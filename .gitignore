@@ -11,7 +11,7 @@ venv/
 
 # Local artefacts
 models/
-port_risk.json
+/port_risk.json
 .streamlit/secrets.toml
 .env
 

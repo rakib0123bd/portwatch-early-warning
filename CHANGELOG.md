@@ -6,7 +6,10 @@ semantic versioning. No release has been tagged or published yet.
 
 ## [Unreleased]
 
-Nothing yet.
+### Fixed
+- `examples/port_risk.json` (the public-data example export) was excluded from the repository
+  by a `.gitignore` rule meant for a local output file, which made one test fail in the first
+  CI run. The rule now applies to the repository root only and the file is committed.
 
 ## [0.1.0] - 2026-12-12
 

@@ -197,7 +197,10 @@ These do not exist yet and nothing in this repository should be read as implying
 - User feedback, adoption or download figures: none.
 - Demo video and screenshots: none.
 - Docker image: a `Dockerfile` is provided but has not been built or tested.
-- CI: `.github/workflows/tests.yml` is provided but has never run on GitHub.
+- CI: GitHub Actions runs the test suite on Ubuntu with Python 3.11 and 3.12. The first run, on 2026-12-13 (UTC), **failed**
+  one of 74 tests on both versions: `examples/port_risk.json` was missing from the repository because a
+  `.gitignore` rule excluded it. The rule was corrected in the following commit; see the Actions tab for the
+  current result.
 
 ## Roadmap
 
