@@ -1,0 +1,1201 @@
+port_code,port_name,period,teu,natl_dwell_hours,teu_adjusted,source
+USLAX,Los Angeles,2015-01-01,771053.0,27.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-02-01,749674.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-03-01,798929.0,28.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-04-01,711194.0,30.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-05-01,733023.0,29.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-06-01,787725.0,27.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-07-01,792092.0,27.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-08-01,899545.0,27.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-09-01,891470.0,27.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-10-01,886532.0,28.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-11-01,834939.0,29.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2015-12-01,823417.0,27.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-01-01,817219.0,27.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-02-01,782388.0,26.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-03-01,778168.0,27.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-04-01,791070.0,27.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-05-01,774096.0,27.6,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-06-01,798251.0,27.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-07-01,852280.0,28.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-08-01,878820.0,26.6,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-09-01,930469.0,27.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-10-01,878169.0,30.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-11-01,859091.0,27.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2016-12-01,878521.0,27.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-01-01,807492.0,29.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-02-01,764072.0,30.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-03-01,780864.0,27.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-04-01,807828.0,27.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-05-01,811279.0,28.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-06-01,902610.0,29.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-07-01,949021.0,28.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-08-01,961529.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-09-01,968589.0,29.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-10-01,1024081.0,29.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-11-01,956138.0,28.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2017-12-01,844682.0,29.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-01-01,879799.0,28.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-02-01,840310.0,29.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-03-01,855249.0,29.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-04-01,948875.0,31.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-05-01,933328.0,31.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-06-01,938888.0,32.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-07-01,952092.0,32.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-08-01,982602.0,31.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-09-01,1015550.0,31.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-10-01,997461.0,30.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-11-01,962233.0,29.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2018-12-01,879651.0,29.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-01-01,800701.0,29.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-02-01,806544.0,29.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-03-01,778368.0,29.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-04-01,803051.0,29.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-05-01,863424.0,28.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-06-01,888268.0,27.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-07-01,937825.0,27.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-08-01,944746.0,29.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-09-01,953641.0,28.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-10-01,930989.0,28.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-11-01,912989.0,26.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2019-12-01,880926.0,28.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-01-01,877325.0,28.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-02-01,834969.0,27.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-03-01,864493.0,28.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-04-01,834139.0,28.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-05-01,857727.0,28.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-06-01,930802.0,28.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-07-01,905947.0,28.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-08-01,894254.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-09-01,881724.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-10-01,851484.0,29.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-11-01,848920.0,25.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2020-12-01,886590.0,27.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-01-01,888822.0,29.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-02-01,920186.0,30.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-03-01,1005068.0,31.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-04-01,1111529.0,32.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-05-01,1112133.0,33.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-06-01,1184739.0,34.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-07-01,1194514.0,32.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-08-01,1141348.0,33.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-09-01,1110748.0,31.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-10-01,1040247.0,31.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-11-01,977115.0,29.6,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2021-12-01,942421.0,29.6,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-01-01,952663.0,30.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-02-01,974772.0,30.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-03-01,875704.0,30.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-04-01,886311.0,29.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-05-01,909607.0,29.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-06-01,976350.0,30.8,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-07-01,1009715.0,29.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-08-01,958110.0,29.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-09-01,1013823.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-10-01,975240.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-11-01,924621.0,27.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2022-12-01,903679.0,29.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-01-01,868634.0,27.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-02-01,897792.0,29.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-03-01,873440.0,28.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-04-01,901887.0,29.3,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-05-01,935109.0,28.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-06-01,982787.0,29.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-07-01,1017231.0,29.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-08-01,972796.0,26.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-09-01,1023112.0,27.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-10-01,1012172.0,27.1,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-11-01,1027350.0,27.6,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2023-12-01,991910.0,29.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-01-01,937169.0,28.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-02-01,887021.0,27.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-03-01,931974.0,27.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-04-01,973901.0,28.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-05-01,978035.0,27.0,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-06-01,995457.0,27.5,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-07-01,1065504.0,28.4,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-08-01,1027277.0,28.9,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-09-01,1062559.0,28.7,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-10-01,1041289.0,26.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-11-01,1019478.0,28.2,False,synthetic:portwatch.synthetic
+USLAX,Los Angeles,2024-12-01,953324.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-01-01,681424.0,27.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-02-01,627447.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-03-01,647232.0,28.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-04-01,635390.0,30.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-05-01,706663.0,29.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-06-01,727570.0,27.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-07-01,724044.0,27.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-08-01,770597.0,27.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-09-01,738377.0,27.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-10-01,714679.0,28.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-11-01,718202.0,29.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2015-12-01,708896.0,27.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-01-01,680542.0,27.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-02-01,693707.0,26.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-03-01,662048.0,27.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-04-01,683424.0,27.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-05-01,758520.0,27.6,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-06-01,740253.0,27.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-07-01,810009.0,28.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-08-01,778831.0,26.6,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-09-01,802113.0,27.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-10-01,787711.0,30.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-11-01,760691.0,27.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2016-12-01,719627.0,27.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-01-01,721037.0,29.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-02-01,683696.0,30.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-03-01,713955.0,27.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-04-01,732685.0,27.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-05-01,729225.0,28.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-06-01,761238.0,29.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-07-01,802638.0,28.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-08-01,783805.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-09-01,823894.0,29.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-10-01,763552.0,29.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-11-01,777956.0,28.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2017-12-01,724716.0,29.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-01-01,696662.0,28.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-02-01,766009.0,29.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-03-01,812173.0,29.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-04-01,844718.0,31.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-05-01,865838.0,31.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-06-01,820612.0,32.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-07-01,887212.0,32.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-08-01,1011014.0,31.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-09-01,971324.0,31.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-10-01,879559.0,30.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-11-01,858079.0,29.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2018-12-01,788194.0,29.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-01-01,779484.0,29.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-02-01,758303.0,29.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-03-01,718546.0,29.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-04-01,730523.0,29.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-05-01,765716.0,28.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-06-01,792682.0,27.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-07-01,779128.0,27.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-08-01,809634.0,29.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-09-01,842655.0,28.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-10-01,810317.0,28.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-11-01,779485.0,26.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2019-12-01,793469.0,28.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-01-01,759956.0,28.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-02-01,785405.0,27.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-03-01,776919.0,28.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-04-01,786365.0,28.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-05-01,788435.0,28.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-06-01,819811.0,28.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-07-01,902901.0,28.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-08-01,849569.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-09-01,808077.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-10-01,812646.0,29.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-11-01,801631.0,25.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2020-12-01,748945.0,27.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-01-01,812408.0,29.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-02-01,836910.0,30.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-03-01,952276.0,31.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-04-01,952362.0,32.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-05-01,989545.0,33.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-06-01,979065.0,34.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-07-01,1020298.0,32.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-08-01,1047569.0,33.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-09-01,1028429.0,31.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-10-01,995978.0,31.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-11-01,927629.0,29.6,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2021-12-01,890947.0,29.6,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-01-01,833501.0,30.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-02-01,842935.0,30.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-03-01,831441.0,30.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-04-01,812719.0,29.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-05-01,881201.0,29.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-06-01,899670.0,30.8,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-07-01,980187.0,29.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-08-01,930078.0,29.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-09-01,882990.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-10-01,839323.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-11-01,780500.0,27.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2022-12-01,785330.0,29.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-01-01,759178.0,27.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-02-01,789802.0,29.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-03-01,788202.0,28.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-04-01,802832.0,29.3,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-05-01,796291.0,28.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-06-01,823619.0,29.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-07-01,907364.0,29.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-08-01,887298.0,26.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-09-01,843960.0,27.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-10-01,884265.0,27.1,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-11-01,868514.0,27.6,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2023-12-01,806346.0,29.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-01-01,800920.0,28.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-02-01,762122.0,27.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-03-01,733770.0,27.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-04-01,755888.0,28.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-05-01,769407.0,27.0,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-06-01,856339.0,27.5,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-07-01,924192.0,28.4,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-08-01,900560.0,28.9,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-09-01,924957.0,28.7,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-10-01,829277.0,26.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-11-01,805953.0,28.2,False,synthetic:portwatch.synthetic
+USLGB,Long Beach,2024-12-01,813067.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-01-01,625037.0,27.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-02-01,642510.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-03-01,602075.0,28.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-04-01,581312.0,30.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-05-01,615204.0,29.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-06-01,676122.0,27.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-07-01,670589.0,27.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-08-01,715228.0,27.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-09-01,756948.0,27.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-10-01,677090.0,28.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-11-01,641967.0,29.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2015-12-01,623399.0,27.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-01-01,605179.0,27.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-02-01,618071.0,26.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-03-01,621637.0,27.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-04-01,591826.0,27.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-05-01,633613.0,27.6,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-06-01,643002.0,27.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-07-01,725062.0,28.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-08-01,708300.0,26.6,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-09-01,712102.0,27.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-10-01,732800.0,30.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-11-01,729514.0,27.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2016-12-01,702615.0,27.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-01-01,628025.0,29.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-02-01,635042.0,30.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-03-01,612120.0,27.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-04-01,630315.0,27.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-05-01,614834.0,28.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-06-01,685659.0,29.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-07-01,703590.0,28.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-08-01,694984.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-09-01,747457.0,29.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-10-01,753815.0,29.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-11-01,726823.0,28.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2017-12-01,746251.0,29.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-01-01,690898.0,28.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-02-01,678446.0,29.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-03-01,691012.0,29.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-04-01,710476.0,31.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-05-01,774045.0,31.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-06-01,784648.0,32.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-07-01,812598.0,32.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-08-01,878456.0,31.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-09-01,820119.0,31.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-10-01,728782.0,30.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-11-01,775231.0,29.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2018-12-01,813768.0,29.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-01-01,737762.0,29.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-02-01,648291.0,29.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-03-01,632027.0,29.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-04-01,635444.0,29.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-05-01,669989.0,28.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-06-01,675955.0,27.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-07-01,734662.0,27.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-08-01,764828.0,29.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-09-01,723631.0,28.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-10-01,767933.0,28.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-11-01,807590.0,26.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2019-12-01,745956.0,28.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-01-01,697050.0,28.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-02-01,674520.0,27.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-03-01,698656.0,28.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-04-01,642047.0,28.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-05-01,684494.0,28.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-06-01,717815.0,28.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-07-01,819751.0,28.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-08-01,800384.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-09-01,842251.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-10-01,783510.0,29.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-11-01,768520.0,25.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2020-12-01,747655.0,27.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-01-01,715877.0,29.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-02-01,736314.0,30.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-03-01,802620.0,31.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-04-01,831033.0,32.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-05-01,808635.0,33.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-06-01,859353.0,34.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-07-01,877745.0,32.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-08-01,892462.0,33.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-09-01,897336.0,31.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-10-01,832310.0,31.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-11-01,765964.0,29.6,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2021-12-01,771436.0,29.6,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-01-01,737347.0,30.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-02-01,661604.0,30.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-03-01,698919.0,30.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-04-01,709697.0,29.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-05-01,738104.0,29.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-06-01,743278.0,30.8,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-07-01,820934.0,29.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-08-01,842221.0,29.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-09-01,904346.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-10-01,862402.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-11-01,811426.0,27.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2022-12-01,784337.0,29.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-01-01,766121.0,27.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-02-01,761045.0,29.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-03-01,760644.0,28.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-04-01,734420.0,29.3,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-05-01,739039.0,28.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-06-01,742088.0,29.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-07-01,828338.0,29.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-08-01,881023.0,26.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-09-01,835841.0,27.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-10-01,822466.0,27.1,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-11-01,811923.0,27.6,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2023-12-01,776121.0,29.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-01-01,774123.0,28.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-02-01,664088.0,27.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-03-01,659085.0,27.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-04-01,668150.0,28.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-05-01,670506.0,27.0,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-06-01,715114.0,27.5,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-07-01,760303.0,28.4,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-08-01,802753.0,28.9,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-09-01,871503.0,28.7,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-10-01,845140.0,26.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-11-01,790376.0,28.2,False,synthetic:portwatch.synthetic
+USNYC,New York/New Jersey,2024-12-01,776332.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-01-01,387224.0,27.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-02-01,357631.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-03-01,380402.0,28.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-04-01,367584.0,30.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-05-01,388059.0,29.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-06-01,392943.0,27.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-07-01,428763.0,27.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-08-01,430091.0,27.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-09-01,425426.0,27.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-10-01,412757.0,28.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-11-01,393128.0,29.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2015-12-01,366250.0,27.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-01-01,381137.0,27.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-02-01,370904.0,26.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-03-01,365182.0,27.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-04-01,380784.0,27.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-05-01,406216.0,27.6,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-06-01,376145.0,27.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-07-01,396189.0,28.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-08-01,400075.0,26.6,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-09-01,451050.0,27.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-10-01,453737.0,30.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-11-01,451340.0,27.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2016-12-01,412632.0,27.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-01-01,388785.0,29.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-02-01,394458.0,30.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-03-01,398832.0,27.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-04-01,404594.0,27.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-05-01,401429.0,28.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-06-01,436766.0,29.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-07-01,457457.0,28.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-08-01,467827.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-09-01,482077.0,29.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-10-01,446663.0,29.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-11-01,421090.0,28.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2017-12-01,446402.0,29.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-01-01,451555.0,28.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-02-01,426041.0,29.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-03-01,413329.0,29.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-04-01,467196.0,31.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-05-01,530058.0,31.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-06-01,575339.0,32.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-07-01,586420.0,32.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-08-01,567674.0,31.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-09-01,528714.0,31.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-10-01,502560.0,30.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-11-01,477806.0,29.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2018-12-01,452041.0,29.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-01-01,481855.0,29.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-02-01,474854.0,29.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-03-01,445734.0,29.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-04-01,407931.0,29.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-05-01,440047.0,28.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-06-01,455054.0,27.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-07-01,466843.0,27.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-08-01,482869.0,29.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-09-01,478063.0,28.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-10-01,491888.0,28.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-11-01,484647.0,26.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2019-12-01,455470.0,28.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-01-01,409375.0,28.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-02-01,413251.0,27.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-03-01,421745.0,28.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-04-01,396327.0,28.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-05-01,446394.0,28.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-06-01,492366.0,28.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-07-01,528198.0,28.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-08-01,505345.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-09-01,513670.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-10-01,499813.0,29.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-11-01,471408.0,25.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2020-12-01,440184.0,27.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-01-01,464432.0,29.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-02-01,485399.0,30.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-03-01,500413.0,31.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-04-01,564798.0,32.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-05-01,590578.0,33.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-06-01,648238.0,34.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-07-01,670807.0,32.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-08-01,641578.0,33.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-09-01,621816.0,31.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-10-01,594250.0,31.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-11-01,541340.0,29.6,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2021-12-01,490591.0,29.6,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-01-01,479239.0,30.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-02-01,456168.0,30.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-03-01,429730.0,30.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-04-01,441820.0,29.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-05-01,488130.0,29.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-06-01,471989.0,30.8,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-07-01,500525.0,29.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-08-01,525435.0,29.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-09-01,529577.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-10-01,525048.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-11-01,484759.0,27.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2022-12-01,473225.0,29.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-01-01,440005.0,27.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-02-01,458119.0,29.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-03-01,451628.0,28.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-04-01,477784.0,29.3,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-05-01,495344.0,28.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-06-01,474858.0,29.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-07-01,488704.0,29.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-08-01,492857.0,26.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-09-01,493209.0,27.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-10-01,499820.0,27.1,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-11-01,480902.0,27.6,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2023-12-01,480077.0,29.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-01-01,457541.0,28.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-02-01,419081.0,27.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-03-01,426369.0,27.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-04-01,424837.0,28.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-05-01,462448.0,27.0,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-06-01,484876.0,27.5,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-07-01,486286.0,28.4,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-08-01,493221.0,28.9,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-09-01,540716.0,28.7,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-10-01,502730.0,26.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-11-01,459010.0,28.2,False,synthetic:portwatch.synthetic
+USSAV,Savannah,2024-12-01,437855.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-01-01,258052.0,27.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-02-01,244855.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-03-01,258988.0,28.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-04-01,228967.0,30.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-05-01,249878.0,29.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-06-01,277681.0,27.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-07-01,279864.0,27.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-08-01,294007.0,27.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-09-01,287493.0,27.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-10-01,276985.0,28.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-11-01,273783.0,29.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2015-12-01,278776.0,27.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-01-01,281431.0,27.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-02-01,258821.0,26.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-03-01,273029.0,27.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-04-01,268295.0,27.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-05-01,286735.0,27.6,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-06-01,284054.0,27.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-07-01,300709.0,28.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-08-01,306315.0,26.6,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-09-01,347648.0,27.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-10-01,335386.0,30.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-11-01,302517.0,27.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2016-12-01,296199.0,27.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-01-01,273714.0,29.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-02-01,258754.0,30.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-03-01,267965.0,27.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-04-01,265588.0,27.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-05-01,272535.0,28.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-06-01,291321.0,29.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-07-01,310041.0,28.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-08-01,317950.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-09-01,299327.0,29.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-10-01,313875.0,29.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-11-01,299420.0,28.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2017-12-01,278732.0,29.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-01-01,274581.0,28.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-02-01,274887.0,29.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-03-01,273405.0,29.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-04-01,304049.0,31.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-05-01,308736.0,31.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-06-01,323958.0,32.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-07-01,338932.0,32.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-08-01,352757.0,31.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-09-01,354559.0,31.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-10-01,326392.0,30.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-11-01,325041.0,29.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2018-12-01,311235.0,29.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-01-01,278233.0,29.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-02-01,254709.0,29.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-03-01,255870.0,29.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-04-01,259670.0,29.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-05-01,276926.0,28.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-06-01,291784.0,27.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-07-01,309075.0,27.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-08-01,326560.0,29.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-09-01,310586.0,28.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-10-01,305435.0,28.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-11-01,294513.0,26.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2019-12-01,290432.0,28.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-01-01,294532.0,28.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-02-01,277766.0,27.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-03-01,257959.0,28.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-04-01,250245.0,28.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-05-01,265855.0,28.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-06-01,287899.0,28.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-07-01,311831.0,28.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-08-01,322748.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-09-01,323707.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-10-01,339403.0,29.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-11-01,311822.0,25.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2020-12-01,293765.0,27.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-01-01,302456.0,29.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-02-01,290050.0,30.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-03-01,316158.0,31.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-04-01,343837.0,32.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-05-01,357102.0,33.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-06-01,394038.0,34.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-07-01,392764.0,32.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-08-01,424497.0,33.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-09-01,401913.0,31.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-10-01,367931.0,31.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-11-01,349300.0,29.6,False,synthetic:portwatch.synthetic
+USHOU,Houston,2021-12-01,317704.0,29.6,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-01-01,301560.0,30.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-02-01,300888.0,30.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-03-01,299547.0,30.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-04-01,288866.0,29.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-05-01,323186.0,29.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-06-01,347537.0,30.8,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-07-01,372617.0,29.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-08-01,371018.0,29.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-09-01,375737.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-10-01,331914.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-11-01,316235.0,27.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2022-12-01,307738.0,29.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-01-01,300022.0,27.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-02-01,292790.0,29.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-03-01,287277.0,28.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-04-01,315268.0,29.3,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-05-01,314879.0,28.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-06-01,322462.0,29.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-07-01,342480.0,29.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-08-01,349867.0,26.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-09-01,346878.0,27.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-10-01,353960.0,27.1,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-11-01,353967.0,27.6,False,synthetic:portwatch.synthetic
+USHOU,Houston,2023-12-01,352017.0,29.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-01-01,326609.0,28.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-02-01,303848.0,27.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-03-01,281692.0,27.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-04-01,286700.0,28.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-05-01,317383.0,27.0,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-06-01,339100.0,27.5,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-07-01,353409.0,28.4,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-08-01,369026.0,28.9,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-09-01,375515.0,28.7,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-10-01,377722.0,26.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-11-01,356833.0,28.2,False,synthetic:portwatch.synthetic
+USHOU,Houston,2024-12-01,331765.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-01-01,143813.0,27.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-02-01,138133.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-03-01,123490.0,28.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-04-01,120976.0,30.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-05-01,135278.0,29.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-06-01,145370.0,27.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-07-01,150974.0,27.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-08-01,159781.0,27.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-09-01,168622.0,27.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-10-01,158886.0,28.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-11-01,168830.0,29.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2015-12-01,154598.0,27.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-01-01,148766.0,27.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-02-01,150284.0,26.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-03-01,146556.0,27.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-04-01,142043.0,27.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-05-01,145353.0,27.6,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-06-01,149893.0,27.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-07-01,155201.0,28.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-08-01,158962.0,26.6,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-09-01,162866.0,27.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-10-01,171872.0,30.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-11-01,165965.0,27.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2016-12-01,157090.0,27.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-01-01,150697.0,29.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-02-01,147426.0,30.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-03-01,150501.0,27.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-04-01,143185.0,27.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-05-01,141834.0,28.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-06-01,164212.0,29.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-07-01,169829.0,28.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-08-01,163611.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-09-01,174164.0,29.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-10-01,177942.0,29.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-11-01,166832.0,28.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2017-12-01,166436.0,29.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-01-01,164421.0,28.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-02-01,163050.0,29.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-03-01,168518.0,29.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-04-01,171238.0,31.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-05-01,191106.0,31.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-06-01,196661.0,32.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-07-01,203780.0,32.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-08-01,215776.0,31.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-09-01,218754.0,31.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-10-01,211976.0,30.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-11-01,201086.0,29.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2018-12-01,184136.0,29.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-01-01,175452.0,29.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-02-01,167222.0,29.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-03-01,154761.0,29.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-04-01,151766.0,29.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-05-01,163867.0,28.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-06-01,166756.0,27.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-07-01,167740.0,27.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-08-01,169347.0,29.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-09-01,175424.0,28.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-10-01,178940.0,28.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-11-01,177291.0,26.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2019-12-01,169905.0,28.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-01-01,159287.0,28.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-02-01,159659.0,27.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-03-01,163797.0,28.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-04-01,150540.0,28.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-05-01,166811.0,28.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-06-01,171155.0,28.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-07-01,173011.0,28.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-08-01,171326.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-09-01,170475.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-10-01,177714.0,29.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-11-01,169622.0,25.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2020-12-01,165176.0,27.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-01-01,173483.0,29.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-02-01,180600.0,30.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-03-01,194519.0,31.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-04-01,215923.0,32.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-05-01,227379.0,33.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-06-01,214654.0,34.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-07-01,227071.0,32.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-08-01,213332.0,33.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-09-01,219541.0,31.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-10-01,216685.0,31.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-11-01,209067.0,29.6,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2021-12-01,200865.0,29.6,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-01-01,187952.0,30.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-02-01,174113.0,30.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-03-01,170778.0,30.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-04-01,163330.0,29.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-05-01,178561.0,29.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-06-01,193271.0,30.8,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-07-01,194754.0,29.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-08-01,201686.0,29.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-09-01,200488.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-10-01,185932.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-11-01,182967.0,27.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2022-12-01,186728.0,29.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-01-01,174719.0,27.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-02-01,167818.0,29.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-03-01,158570.0,28.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-04-01,161409.0,29.3,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-05-01,172627.0,28.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-06-01,167802.0,29.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-07-01,190213.0,29.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-08-01,184537.0,26.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-09-01,184301.0,27.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-10-01,190392.0,27.1,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-11-01,202300.0,27.6,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2023-12-01,179172.0,29.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-01-01,181638.0,28.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-02-01,164514.0,27.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-03-01,162534.0,27.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-04-01,162594.0,28.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-05-01,176078.0,27.0,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-06-01,181375.0,27.5,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-07-01,201279.0,28.4,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-08-01,196869.0,28.9,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-09-01,209143.0,28.7,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-10-01,196369.0,26.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-11-01,189067.0,28.2,False,synthetic:portwatch.synthetic
+USSEA,Seattle,2024-12-01,176028.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-01-01,134081.0,27.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-02-01,127621.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-03-01,128431.0,28.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-04-01,122827.0,30.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-05-01,128980.0,29.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-06-01,128531.0,27.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-07-01,137841.0,27.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-08-01,151350.0,27.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-09-01,159352.0,27.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-10-01,168819.0,28.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-11-01,152478.0,29.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2015-12-01,150025.0,27.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-01-01,140897.0,27.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-02-01,133074.0,26.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-03-01,134200.0,27.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-04-01,135766.0,27.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-05-01,138715.0,27.6,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-06-01,140583.0,27.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-07-01,144070.0,28.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-08-01,142463.0,26.6,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-09-01,155896.0,27.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-10-01,155212.0,30.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-11-01,148719.0,27.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2016-12-01,144744.0,27.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-01-01,143762.0,29.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-02-01,138587.0,30.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-03-01,133986.0,27.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-04-01,141229.0,27.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-05-01,149831.0,28.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-06-01,157974.0,29.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-07-01,167729.0,28.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-08-01,172847.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-09-01,176494.0,29.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-10-01,172944.0,29.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-11-01,169046.0,28.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2017-12-01,161654.0,29.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-01-01,145469.0,28.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-02-01,147541.0,29.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-03-01,141185.0,29.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-04-01,148714.0,31.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-05-01,170432.0,31.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-06-01,180721.0,32.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-07-01,195427.0,32.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-08-01,190747.0,31.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-09-01,178070.0,31.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-10-01,170803.0,30.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-11-01,165584.0,29.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2018-12-01,160160.0,29.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-01-01,160053.0,29.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-02-01,147466.0,29.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-03-01,142349.0,29.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-04-01,135996.0,29.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-05-01,147158.0,28.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-06-01,153174.0,27.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-07-01,155523.0,27.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-08-01,159653.0,29.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-09-01,161181.0,28.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-10-01,163250.0,28.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-11-01,171331.0,26.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2019-12-01,157539.0,28.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-01-01,148574.0,28.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-02-01,134346.0,27.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-03-01,136938.0,28.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-04-01,138311.0,28.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-05-01,143090.0,28.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-06-01,162580.0,28.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-07-01,169782.0,28.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-08-01,178714.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-09-01,175334.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-10-01,173326.0,29.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-11-01,163766.0,25.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2020-12-01,158171.0,27.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-01-01,167170.0,29.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-02-01,151349.0,30.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-03-01,151437.0,31.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-04-01,167534.0,32.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-05-01,180348.0,33.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-06-01,194989.0,34.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-07-01,206075.0,32.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-08-01,202578.0,33.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-09-01,208196.0,31.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-10-01,206284.0,31.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-11-01,188981.0,29.6,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2021-12-01,180856.0,29.6,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-01-01,170110.0,30.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-02-01,157718.0,30.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-03-01,157296.0,30.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-04-01,154885.0,29.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-05-01,164591.0,29.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-06-01,180336.0,30.8,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-07-01,168298.0,29.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-08-01,167283.0,29.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-09-01,165779.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-10-01,167170.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-11-01,161954.0,27.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2022-12-01,155183.0,29.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-01-01,147901.0,27.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-02-01,146872.0,29.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-03-01,160985.0,28.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-04-01,169705.0,29.3,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-05-01,164988.0,28.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-06-01,163437.0,29.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-07-01,169624.0,29.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-08-01,164995.0,26.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-09-01,170428.0,27.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-10-01,169565.0,27.1,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-11-01,168815.0,27.6,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2023-12-01,156396.0,29.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-01-01,151300.0,28.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-02-01,147064.0,27.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-03-01,149190.0,27.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-04-01,153185.0,28.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-05-01,154369.0,27.0,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-06-01,170050.0,27.5,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-07-01,173568.0,28.4,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-08-01,184119.0,28.9,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-09-01,187219.0,28.7,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-10-01,175227.0,26.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-11-01,171298.0,28.2,False,synthetic:portwatch.synthetic
+USTIW,Tacoma,2024-12-01,169923.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-01-01,194675.0,27.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-02-01,197762.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-03-01,203514.0,28.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-04-01,191988.0,30.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-05-01,199639.0,29.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-06-01,213888.0,27.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-07-01,231669.0,27.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-08-01,219191.0,27.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-09-01,207563.0,27.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-10-01,216636.0,28.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-11-01,202533.0,29.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2015-12-01,188755.0,27.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-01-01,186993.0,27.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-02-01,190463.0,26.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-03-01,191987.0,27.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-04-01,191804.0,27.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-05-01,191932.0,27.6,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-06-01,193504.0,27.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-07-01,203035.0,28.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-08-01,226007.0,26.6,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-09-01,227968.0,27.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-10-01,231296.0,30.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-11-01,217529.0,27.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2016-12-01,209680.0,27.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-01-01,199550.0,29.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-02-01,180371.0,30.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-03-01,181804.0,27.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-04-01,178790.0,27.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-05-01,176283.0,28.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-06-01,192301.0,29.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-07-01,221030.0,28.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-08-01,222124.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-09-01,236560.0,29.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-10-01,235431.0,29.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-11-01,237938.0,28.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2017-12-01,220824.0,29.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-01-01,219295.0,28.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-02-01,222349.0,29.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-03-01,218690.0,29.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-04-01,238311.0,31.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-05-01,256171.0,31.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-06-01,253505.0,32.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-07-01,251884.0,32.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-08-01,248574.0,31.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-09-01,250949.0,31.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-10-01,245078.0,30.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-11-01,230117.0,29.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2018-12-01,228335.0,29.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-01-01,228860.0,29.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-02-01,222907.0,29.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-03-01,221598.0,29.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-04-01,221594.0,29.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-05-01,214278.0,28.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-06-01,232357.0,27.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-07-01,226907.0,27.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-08-01,235756.0,29.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-09-01,231267.0,28.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-10-01,230379.0,28.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-11-01,214499.0,26.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2019-12-01,211569.0,28.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-01-01,199809.0,28.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-02-01,211656.0,27.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-03-01,228793.0,28.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-04-01,211723.0,28.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-05-01,219684.0,28.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-06-01,222431.0,28.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-07-01,230859.0,28.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-08-01,239506.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-09-01,237129.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-10-01,253174.0,29.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-11-01,232346.0,25.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2020-12-01,235309.0,27.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-01-01,235711.0,29.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-02-01,247207.0,30.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-03-01,253244.0,31.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-04-01,272950.0,32.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-05-01,279837.0,33.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-06-01,277764.0,34.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-07-01,296344.0,32.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-08-01,298945.0,33.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-09-01,295667.0,31.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-10-01,298486.0,31.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-11-01,284721.0,29.6,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2021-12-01,256411.0,29.6,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-01-01,248291.0,30.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-02-01,232844.0,30.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-03-01,227646.0,30.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-04-01,219748.0,29.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-05-01,250518.0,29.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-06-01,254889.0,30.8,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-07-01,255597.0,29.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-08-01,264959.0,29.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-09-01,236363.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-10-01,222382.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-11-01,230346.0,27.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2022-12-01,236676.0,29.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-01-01,231731.0,27.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-02-01,221474.0,29.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-03-01,220529.0,28.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-04-01,242323.0,29.3,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-05-01,246814.0,28.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-06-01,240561.0,29.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-07-01,249315.0,29.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-08-01,246928.0,26.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-09-01,227310.0,27.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-10-01,242092.0,27.1,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-11-01,248544.0,27.6,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2023-12-01,229096.0,29.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-01-01,223320.0,28.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-02-01,206893.0,27.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-03-01,204994.0,27.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-04-01,213756.0,28.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-05-01,213111.0,27.0,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-06-01,234898.0,27.5,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-07-01,253666.0,28.4,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-08-01,252621.0,28.9,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-09-01,236394.0,28.7,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-10-01,235605.0,26.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-11-01,249937.0,28.2,False,synthetic:portwatch.synthetic
+USOAK,Oakland,2024-12-01,221662.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-01-01,204111.0,27.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-02-01,200617.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-03-01,198732.0,28.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-04-01,197173.0,30.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-05-01,205390.0,29.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-06-01,220398.0,27.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-07-01,224613.0,27.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-08-01,235988.0,27.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-09-01,215762.0,27.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-10-01,222881.0,28.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-11-01,212541.0,29.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2015-12-01,202393.0,27.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-01-01,201035.0,27.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-02-01,187945.0,26.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-03-01,197721.0,27.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-04-01,211398.0,27.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-05-01,213047.0,27.6,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-06-01,201690.0,27.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-07-01,219829.0,28.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-08-01,227632.0,26.6,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-09-01,218424.0,27.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-10-01,217615.0,30.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-11-01,227272.0,27.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2016-12-01,223388.0,27.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-01-01,219607.0,29.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-02-01,226827.0,30.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-03-01,223426.0,27.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-04-01,220870.0,27.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-05-01,237875.0,28.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-06-01,239215.0,29.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-07-01,236459.0,28.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-08-01,239524.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-09-01,245729.0,29.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-10-01,239520.0,29.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-11-01,233283.0,28.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2017-12-01,252787.0,29.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-01-01,240045.0,28.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-02-01,228788.0,29.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-03-01,243452.0,29.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-04-01,259604.0,31.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-05-01,275935.0,31.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-06-01,288366.0,32.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-07-01,282158.0,32.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-08-01,291988.0,31.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-09-01,302251.0,31.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-10-01,279131.0,30.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-11-01,257407.0,29.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2018-12-01,245527.0,29.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-01-01,237347.0,29.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-02-01,226052.0,29.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-03-01,212161.0,29.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-04-01,217970.0,29.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-05-01,213097.0,28.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-06-01,230763.0,27.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-07-01,233088.0,27.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-08-01,238471.0,29.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-09-01,227683.0,28.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-10-01,250489.0,28.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-11-01,255947.0,26.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2019-12-01,245493.0,28.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-01-01,220727.0,28.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-02-01,226843.0,27.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-03-01,235493.0,28.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-04-01,212657.0,28.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-05-01,223351.0,28.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-06-01,240248.0,28.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-07-01,259174.0,28.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-08-01,254451.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-09-01,253277.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-10-01,266980.0,29.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-11-01,258476.0,25.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2020-12-01,222457.0,27.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-01-01,234656.0,29.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-02-01,249945.0,30.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-03-01,258378.0,31.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-04-01,298090.0,32.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-05-01,327342.0,33.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-06-01,316777.0,34.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-07-01,333258.0,32.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-08-01,316599.0,33.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-09-01,305877.0,31.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-10-01,317335.0,31.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-11-01,283407.0,29.6,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2021-12-01,272324.0,29.6,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-01-01,244898.0,30.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-02-01,260414.0,30.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-03-01,252273.0,30.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-04-01,240079.0,29.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-05-01,263045.0,29.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-06-01,254148.0,30.8,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-07-01,277749.0,29.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-08-01,269542.0,29.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-09-01,261701.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-10-01,252817.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-11-01,238184.0,27.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2022-12-01,254445.0,29.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-01-01,245995.0,27.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-02-01,252373.0,29.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-03-01,240666.0,28.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-04-01,246774.0,29.3,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-05-01,244771.0,28.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-06-01,261948.0,29.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-07-01,259293.0,29.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-08-01,273507.0,26.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-09-01,275694.0,27.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-10-01,264001.0,27.1,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-11-01,279237.0,27.6,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2023-12-01,272656.0,29.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-01-01,264161.0,28.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-02-01,236922.0,27.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-03-01,228901.0,27.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-04-01,227568.0,28.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-05-01,246753.0,27.0,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-06-01,266431.0,27.5,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-07-01,272537.0,28.4,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-08-01,262189.0,28.9,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-09-01,278417.0,28.7,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-10-01,280308.0,26.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-11-01,273451.0,28.2,False,synthetic:portwatch.synthetic
+USCHS,Charleston,2024-12-01,268839.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-01-01,239134.0,27.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-02-01,221512.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-03-01,214457.0,28.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-04-01,222556.0,30.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-05-01,233292.0,29.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-06-01,240968.0,27.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-07-01,234894.0,27.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-08-01,250742.0,27.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-09-01,272854.0,27.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-10-01,261991.0,28.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-11-01,262488.0,29.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2015-12-01,238365.0,27.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-01-01,247247.0,27.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-02-01,235407.0,26.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-03-01,236905.0,27.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-04-01,260541.0,27.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-05-01,269832.0,27.6,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-06-01,263412.0,27.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-07-01,271011.0,28.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-08-01,273187.0,26.6,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-09-01,287206.0,27.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-10-01,283249.0,30.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-11-01,270294.0,27.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2016-12-01,274141.0,27.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-01-01,255688.0,29.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-02-01,265543.0,30.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-03-01,253811.0,27.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-04-01,264726.0,27.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-05-01,262824.0,28.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-06-01,283827.0,29.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-07-01,283027.0,28.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-08-01,279309.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-09-01,293008.0,29.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-10-01,301608.0,29.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-11-01,291917.0,28.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2017-12-01,265789.0,29.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-01-01,246303.0,28.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-02-01,237153.0,29.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-03-01,234511.0,29.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-04-01,262264.0,31.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-05-01,298146.0,31.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-06-01,308326.0,32.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-07-01,297634.0,32.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-08-01,314263.0,31.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-09-01,315561.0,31.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-10-01,329542.0,30.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-11-01,290573.0,29.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2018-12-01,278014.0,29.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-01-01,286410.0,29.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-02-01,270564.0,29.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-03-01,259535.0,29.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-04-01,255122.0,29.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-05-01,267919.0,28.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-06-01,283981.0,27.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-07-01,282790.0,27.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-08-01,299897.0,29.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-09-01,283915.0,28.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-10-01,295598.0,28.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-11-01,291211.0,26.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2019-12-01,269535.0,28.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-01-01,261348.0,28.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-02-01,250240.0,27.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-03-01,247284.0,28.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-04-01,247635.0,28.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-05-01,252009.0,28.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-06-01,277667.0,28.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-07-01,286187.0,28.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-08-01,304504.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-09-01,293354.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-10-01,293339.0,29.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-11-01,279722.0,25.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2020-12-01,288994.0,27.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-01-01,286321.0,29.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-02-01,283005.0,30.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-03-01,299131.0,31.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-04-01,294385.0,32.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-05-01,315924.0,33.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-06-01,358340.0,34.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-07-01,366338.0,32.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-08-01,365055.0,33.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-09-01,365991.0,31.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-10-01,362433.0,31.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-11-01,309510.0,29.6,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2021-12-01,281178.0,29.6,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-01-01,281743.0,30.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-02-01,268831.0,30.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-03-01,279762.0,30.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-04-01,271745.0,29.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-05-01,271192.0,29.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-06-01,280615.0,30.8,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-07-01,277377.0,29.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-08-01,299411.0,29.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-09-01,307460.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-10-01,303942.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-11-01,306289.0,27.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2022-12-01,312641.0,29.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-01-01,288261.0,27.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-02-01,261143.0,29.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-03-01,268652.0,28.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-04-01,279991.0,29.3,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-05-01,290262.0,28.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-06-01,304365.0,29.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-07-01,308839.0,29.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-08-01,341858.0,26.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-09-01,319204.0,27.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-10-01,329699.0,27.1,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-11-01,297449.0,27.6,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2023-12-01,283686.0,29.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-01-01,294485.0,28.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-02-01,270603.0,27.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-03-01,274953.0,27.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-04-01,276299.0,28.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-05-01,288753.0,27.0,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-06-01,316573.0,27.5,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-07-01,322958.0,28.4,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-08-01,309022.0,28.9,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-09-01,315463.0,28.7,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-10-01,325509.0,26.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-11-01,320004.0,28.2,False,synthetic:portwatch.synthetic
+USORF,Norfolk (Port of Virginia),2024-12-01,289814.0,28.1,False,synthetic:portwatch.synthetic

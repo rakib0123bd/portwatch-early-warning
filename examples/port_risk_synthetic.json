@@ -1,0 +1,137 @@
+{
+  "schema": "portwatch.port_risk/v1",
+  "generated_at": "2026-12-13T03:36:14+00:00",
+  "data_label": "synthetic",
+  "ports": [
+    {
+      "port_code": "USCHS",
+      "port_name": "Charleston",
+      "period": "2025-01",
+      "risk_score": 0.0118,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Latest month throughput +4% vs trailing 12-month average",
+        "Prior month throughput +5% vs its trailing average",
+        "Year-over-year throughput change -1%"
+      ]
+    },
+    {
+      "port_code": "USHOU",
+      "port_name": "Houston",
+      "period": "2025-01",
+      "risk_score": 0.0032,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Prior month throughput +6% vs its trailing average",
+        "Year-over-year throughput change -6%",
+        "Latest observed month not elevated"
+      ]
+    },
+    {
+      "port_code": "USLAX",
+      "port_name": "Los Angeles",
+      "period": "2025-01",
+      "risk_score": 0.002,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Year-over-year throughput change -4%",
+        "Prior month throughput +3% vs its trailing average",
+        "Latest observed month not elevated"
+      ]
+    },
+    {
+      "port_code": "USLGB",
+      "port_name": "Long Beach",
+      "period": "2025-01",
+      "risk_score": 0.0039,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Latest observed month not elevated",
+        "National container-vessel dwell 28 h",
+        "Throughput two months ago -0% vs its trailing average"
+      ]
+    },
+    {
+      "port_code": "USNYC",
+      "port_name": "New York/New Jersey",
+      "period": "2025-01",
+      "risk_score": 0.0091,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Latest month throughput +4% vs trailing 12-month average",
+        "Prior month throughput +5% vs its trailing average",
+        "Latest observed month not elevated"
+      ]
+    },
+    {
+      "port_code": "USOAK",
+      "port_name": "Oakland",
+      "period": "2025-01",
+      "risk_score": 0.0031,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Prior month throughput +9% vs its trailing average",
+        "Year-over-year throughput change -3%",
+        "Latest observed month not elevated"
+      ]
+    },
+    {
+      "port_code": "USORF",
+      "port_name": "Norfolk (Port of Virginia)",
+      "period": "2025-01",
+      "risk_score": 0.002,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Prior month throughput +7% vs its trailing average",
+        "Latest observed month not elevated",
+        "National container-vessel dwell 28 h"
+      ]
+    },
+    {
+      "port_code": "USSAV",
+      "port_name": "Savannah",
+      "period": "2025-01",
+      "risk_score": 0.0009,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Year-over-year throughput change -9%",
+        "Latest observed month not elevated",
+        "National container-vessel dwell 28 h"
+      ]
+    },
+    {
+      "port_code": "USSEA",
+      "port_name": "Seattle",
+      "period": "2025-01",
+      "risk_score": 0.0017,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Year-over-year throughput change -2%",
+        "Prior month throughput +2% vs its trailing average",
+        "Latest observed month not elevated"
+      ]
+    },
+    {
+      "port_code": "USTIW",
+      "port_name": "Tacoma",
+      "period": "2025-01",
+      "risk_score": 0.0088,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "Latest month throughput +3% vs trailing 12-month average",
+        "Prior month throughput +4% vs its trailing average",
+        "Latest observed month not elevated"
+      ]
+    }
+  ]
+}

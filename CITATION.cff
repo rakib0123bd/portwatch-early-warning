@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. No DOI has been assigned yet."
+title: "PortWatch - Predictive Port Congestion and Freight Delay Early-Warning System"
+type: software
+authors:
+  - family-names: "Hasan"
+    given-names: "Molla Al Rakib"
+version: 0.1.0
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/rakib0123bd/portwatch-early-warning"
+abstract: >-
+  Open-source research prototype that flags elevated container-port throughput
+  pressure from public U.S. Bureau of Transportation Statistics data, with a
+  walk-forward retrospective validation against a historical-average baseline.
+  The v0.1.0 validation on public data did not meet its predefined acceptance criteria.
+keywords:
+  - port congestion
+  - freight
+  - early warning
+  - supply chain resilience
+  - time series

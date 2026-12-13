@@ -1,0 +1,39 @@
+{
+  "portal": "https://data.bts.gov",
+  "retrieved_at_utc": "2026-12-13T03:09:23+00:00",
+  "datasets": [
+    {
+      "dataset_id": "rd72-aq8r",
+      "name": "Monthly TEU Data",
+      "url": "https://data.bts.gov/resource/rd72-aq8r.csv?$limit=50000&$order=:id",
+      "landing_page": "https://data.bts.gov/d/rd72-aq8r",
+      "attribution": "U.S. DOT/Bureau of Transportation Statistics",
+      "license": "Public Domain",
+      "file": "raw/bts_monthly_teu_rd72-aq8r.csv",
+      "rows": 46,
+      "sha256": "54ef792dfde27f8e89d19b6d36e234b69e90d6d653fd8cd872bec8d3f530084a"
+    },
+    {
+      "dataset_id": "iahn-a7j4",
+      "name": "20-Foot Equivalent Units (TEU) Handled by Select U.S. Container Ports January 2020 to August 2023",
+      "url": "https://data.bts.gov/resource/iahn-a7j4.csv?$limit=50000&$order=unnamed_column",
+      "landing_page": "https://data.bts.gov/d/iahn-a7j4",
+      "attribution": "U.S. DOT/Bureau of Transportation Statistics",
+      "license": "Public Domain U.S. Government",
+      "file": "raw/bts_teu_select_ports_iahn-a7j4.csv",
+      "rows": 44,
+      "sha256": "bcf724b871e0396943673d5f7a0635205f585c821576d1c14b15ad8c92bad9fb"
+    },
+    {
+      "dataset_id": "nfsh-p62e",
+      "name": "Monthly Average Container Vessel Dwell Times at the Top 25 U.S. Container Ports January 2019 to June 2023",
+      "url": "https://data.bts.gov/resource/nfsh-p62e.csv?$limit=50000&$order=month_year",
+      "landing_page": "https://data.bts.gov/d/nfsh-p62e",
+      "attribution": "U.S. DOT/Bureau of Transportation Statistics",
+      "license": "Public Domain U.S. Government",
+      "file": "raw/bts_container_vessel_dwell_nfsh-p62e.csv",
+      "rows": 54,
+      "sha256": "85cfae7dae883b518cbc5dce209da93185b514f77e937c2d11a8abb46d6d9f33"
+    }
+  ]
+}

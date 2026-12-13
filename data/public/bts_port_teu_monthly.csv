@@ -1,0 +1,505 @@
+port_code,port_name,period,teu,natl_dwell_hours,teu_adjusted,source
+USCHS,Charleston,2019-01-01,205689.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-02-01,178131.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-03-01,214113.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-04-01,204621.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-05-01,204457.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-06-01,200406.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-07-01,210542.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-08-01,233110.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-09-01,194948.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-10-01,217360.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-11-01,184928.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2019-12-01,187882.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-01-01,211020.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-02-01,197214.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-03-01,185632.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-04-01,176151.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-05-01,169706.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-06-01,156493.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-07-01,176974.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-08-01,208837.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-09-01,195101.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-10-01,216197.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-11-01,207067.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2020-12-01,209607.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-01-01,216265.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-02-01,182269.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-03-01,248797.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-04-01,225136.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-05-01,230871.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-06-01,231759.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-07-01,244822.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-08-01,234689.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-09-01,205008.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-10-01,234923.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-11-01,250711.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2021-12-01,246199.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-01-01,226516.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-02-01,230420.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-03-01,264334.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-04-01,264098.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-05-01,255105.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-06-01,196225.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-07-01,216098.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-08-01,223412.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-09-01,226808.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-10-01,256879.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-11-01,213073.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2022-12-01,219350.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-01-01,215239.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-02-01,201419.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-03-01,193085.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-04-01,214101.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-05-01,198824.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-06-01,203092.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-07-01,208134.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USCHS,Charleston,2023-08-01,203170.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-01-01,214952.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-02-01,198494.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-03-01,280721.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-04-01,252693.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-05-01,263061.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-06-01,251488.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-07-01,259993.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-08-01,259110.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-09-01,251524.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-10-01,258571.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-11-01,245738.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2019-12-01,250946.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-01-01,268773.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-02-01,255474.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-03-01,248840.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-04-01,221540.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-05-01,222250.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-06-01,210932.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-07-01,234737.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-08-01,248630.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-09-01,254405.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-10-01,296210.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-11-01,262930.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2020-12-01,276443.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-01-01,255039.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-02-01,198763.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-03-01,297397.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-04-01,275840.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-05-01,288127.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-06-01,292587.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-07-01,297621.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-08-01,320086.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-09-01,281500.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-10-01,328486.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-11-01,314576.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2021-12-01,303204.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-01-01,323427.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-02-01,271399.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-03-01,308557.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-04-01,334493.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-05-01,335366.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-06-01,323823.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-07-01,328498.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-08-01,382842.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-09-01,353524.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-10-01,371994.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-11-01,348950.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2022-12-01,288027.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-01-01,319990.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-02-01,313452.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-03-01,300589.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-04-01,307879.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-05-01,300482.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-06-01,315983.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-07-01,344163.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USHOU,Houston,2023-08-01,307624.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-01-01,852450.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-02-01,705307.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-03-01,650977.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-04-01,736466.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-05-01,828662.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-06-01,764777.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-07-01,912154.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-08-01,861081.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-09-01,779903.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-10-01,770189.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-11-01,728918.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2019-12-01,746750.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-01-01,806144.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-02-01,544037.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-03-01,449568.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-04-01,688999.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-05-01,581665.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-06-01,691475.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-07-01,856389.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-08-01,961833.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-09-01,883625.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-10-01,980729.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-11-01,889746.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2020-12-01,879186.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-01-01,835516.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-02-01,799315.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-03-01,957599.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-04-01,946966.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-05-01,1012048.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-06-01,876430.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-07-01,890800.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-08-01,954377.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-09-01,903865.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-10-01,902644.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-11-01,811460.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2021-12-01,786589.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-01-01,865595.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-02-01,857764.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-03-01,958674.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-04-01,887357.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-05-01,967900.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-06-01,876611.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-07-01,935424.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-08-01,805315.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-09-01,709873.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-10-01,678429.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-11-01,639344.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2022-12-01,728872.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-01-01,726014.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-02-01,487846.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-03-01,623231.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-04-01,688110.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-05-01,779140.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-06-01,833035.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-07-01,684291.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLAX,Los Angeles,2023-08-01,828016.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-01-01,657286.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-02-01,596617.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-03-01,552821.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-04-01,628122.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-05-01,573623.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-06-01,677167.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-07-01,621780.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-08-01,663992.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-09-01,706955.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-10-01,688425.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-11-01,599985.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2019-12-01,665261.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-01-01,626829.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-02-01,538428.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-03-01,517664.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-04-01,519731.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-05-01,628206.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-06-01,602180.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-07-01,753082.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-08-01,725611.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-09-01,795580.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-10-01,806603.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-11-01,753524.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2020-12-01,815886.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-01-01,764007.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-02-01,771735.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-03-01,840386.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-04-01,746189.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-05-01,907216.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-06-01,724297.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-07-01,784846.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-08-01,807705.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-09-01,748473.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-10-01,789716.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-11-01,745489.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2021-12-01,754314.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-01-01,800944.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-02-01,796560.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-03-01,863156.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-04-01,820719.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-05-01,890989.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-06-01,835412.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-07-01,785843.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-08-01,806940.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-09-01,741823.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-10-01,658428.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-11-01,588743.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2022-12-01,544105.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-01-01,573773.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-02-01,543676.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-03-01,603879.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-04-01,656050.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-05-01,758226.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-06-01,597076.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-07-01,578250.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USLGB,Long Beach,2023-08-01,682313.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-01-01,622531.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-02-01,585216.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-03-01,585098.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-04-01,605263.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-05-01,643706.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-06-01,611027.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-07-01,662994.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-08-01,679585.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-09-01,624961.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-10-01,666381.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-11-01,599626.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2019-12-01,584743.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-01-01,617024.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-02-01,579124.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-03-01,560830.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-04-01,559929.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-05-01,537412.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-06-01,511306.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-07-01,607463.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-08-01,688365.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-09-01,720969.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-10-01,755437.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-11-01,738885.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2020-12-01,709075.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-01-01,721284.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-02-01,625120.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-03-01,789776.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-04-01,712799.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-05-01,796423.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-06-01,749400.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-07-01,758810.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-08-01,780782.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-09-01,724418.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-10-01,796704.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-11-01,759390.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2021-12-01,770753.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-01-01,765050.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-02-01,759248.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-03-01,862117.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-04-01,802963.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-05-01,845305.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-06-01,859953.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-07-01,776167.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-08-01,843191.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-09-01,842219.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-10-01,792548.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-11-01,723069.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2022-12-01,613011.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-01-01,645430.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-02-01,571177.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-03-01,574425.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-04-01,648462.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-05-01,676311.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-06-01,624512.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-07-01,725479.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USNYC,New York/New Jersey,2023-08-01,662740.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-01-01,212493.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-02-01,185685.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-03-01,213972.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-04-01,216003.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-05-01,223095.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-06-01,203730.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-07-01,218191.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-08-01,224535.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-09-01,206539.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-10-01,204880.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-11-01,197343.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2019-12-01,193963.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-01-01,211250.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-02-01,180226.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-03-01,190189.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-04-01,201918.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-05-01,185595.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-06-01,199011.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-07-01,219080.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-08-01,225489.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-09-01,225807.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-10-01,216665.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-11-01,197695.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2020-12-01,208340.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-01-01,199098.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-02-01,190489.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-03-01,241468.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-04-01,221838.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-05-01,226406.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-06-01,222483.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-07-01,211396.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-08-01,220052.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-09-01,182935.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-10-01,173310.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-11-01,189111.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2021-12-01,169661.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-01-01,193205.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-02-01,194388.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-03-01,214460.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-04-01,188495.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-05-01,224298.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-06-01,215953.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-07-01,160356.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-08-01,211123.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-09-01,184729.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-10-01,202487.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-11-01,184607.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2022-12-01,163028.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-01-01,179228.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-02-01,153837.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-03-01,170266.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-04-01,174482.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-05-01,178513.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-06-01,155827.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-07-01,181555.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USOAK,Oakland,2023-08-01,179162.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-01-01,240111.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-02-01,228151.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-03-01,240035.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-04-01,245933.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-05-01,260894.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-06-01,239329.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-07-01,265559.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-08-01,257675.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-09-01,241416.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-10-01,266976.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-11-01,226982.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2019-12-01,224902.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-01-01,227234.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-02-01,207816.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-03-01,219315.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-04-01,207244.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-05-01,201837.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-06-01,210669.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-07-01,221029.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-08-01,247349.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-09-01,256439.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-10-01,274215.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-11-01,279868.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2020-12-01,260401.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-01-01,270969.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-02-01,248526.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-03-01,279514.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-04-01,286405.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-05-01,314941.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-06-01,281346.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-07-01,293127.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-08-01,307023.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-09-01,306217.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-10-01,318482.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-11-01,290760.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2021-12-01,325527.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-01-01,262020.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-02-01,296202.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-03-01,314698.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-04-01,323244.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-05-01,341611.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-06-01,316250.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-07-01,317691.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-08-01,340925.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-09-01,312230.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-10-01,318452.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-11-01,285944.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2022-12-01,273966.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-01-01,288380.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-02-01,256967.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-03-01,248815.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-04-01,256414.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-05-01,265875.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-06-01,263998.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-07-01,298202.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USORF,Norfolk (Port of Virginia),2023-08-01,287233.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-01-01,430079.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-02-01,312042.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-03-01,410326.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-04-01,364481.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-05-01,373394.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-06-01,361906.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-07-01,387024.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-08-01,437746.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-09-01,369999.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-10-01,428382.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-11-01,362964.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2019-12-01,360835.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-01-01,377672.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-02-01,364406.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-03-01,335789.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-04-01,337891.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-05-01,337360.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-06-01,338287.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-07-01,360696.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-08-01,441596.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-09-01,412138.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-10-01,464095.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-11-01,464805.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2020-12-01,447520.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-01-01,459607.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-02-01,390804.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-03-01,498065.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-04-01,466634.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-05-01,478621.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-06-01,446814.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-07-01,449915.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-08-01,485595.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-09-01,472062.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-10-01,504347.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-11-01,495749.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2021-12-01,464951.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-01-01,476713.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-02-01,460413.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-03-01,444690.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-04-01,495783.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-05-01,519388.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-06-01,494107.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-07-01,530800.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-08-01,575515.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-09-01,436279.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-10-01,552806.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-11-01,464883.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2022-12-01,440760.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-01-01,421714.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-02-01,394793.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-03-01,367880.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-04-01,408686.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-05-01,400511.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-06-01,381826.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-07-01,447587.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSAV,Savannah,2023-08-01,413294.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-01-01,261643.0,29.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-02-01,215931.0,31.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-03-01,270144.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-04-01,259814.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-05-01,253273.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-06-01,275272.0,27.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-07-01,261873.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-08-01,257100.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-09-01,278525.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-10-01,248680.0,27.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-11-01,217491.0,27.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2019-12-01,228137.0,28.0,True,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-01-01,219245.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-02-01,212374.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-03-01,201914.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-04-01,193967.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-05-01,183430.0,26.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-06-01,222388.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-07-01,206272.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-08-01,214632.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-09-01,246854.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-10-01,238740.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-11-01,249319.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2020-12-01,246594.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-01-01,239185.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-02-01,217241.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-03-01,275483.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-04-01,241606.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-05-01,270678.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-06-01,270595.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-07-01,246556.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-08-01,245829.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-09-01,267622.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-10-01,253164.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-11-01,263861.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2021-12-01,200307.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-01-01,223443.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-02-01,244896.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-03-01,266261.0,34.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-04-01,206960.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-05-01,253883.0,37.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-06-01,240942.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-07-01,194193.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-08-01,216018.0,36.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-09-01,215599.0,35.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-10-01,211781.0,32.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-11-01,188586.0,33.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2022-12-01,186986.0,31.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-01-01,164683.0,30.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-02-01,176119.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-03-01,178658.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-04-01,174371.0,28.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-05-01,163947.0,29.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-06-01,185139.0,27.0,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-07-01,162273.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
+USSEA,Seattle-Tacoma (NWSA),2023-08-01,169359.0,,False,public:data.bts.gov/iahn-a7j4+rd72-aq8r+nfsh-p62e
